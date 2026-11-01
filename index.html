@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OCUP — Temporal Authority Governance for the Autonomous Era</title>
+<meta name="description" content="OCUP: Temporal Authority Governance for autonomous systems. Phase I hardware evidence complete on an AMD Kria KR260 reference path. Now inviting semiconductor, robotics, insurance and policy partners.">
+<meta property="og:title" content="OCUP — Temporal Authority Governance for the Autonomous Era">
+<meta property="og:description" content="Machines may exercise delegated authority, but must not become the source of their own continued authority. Phase I KR260 hardware evidence complete.">
+<meta property="og:image" content="OCUP-Hero.png">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-S0TKVY1F8Y"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-S0TKVY1F8Y');
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="ocup-home.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- ============ PAGE-LONG VIDEO BACKGROUND (unchanged) ============ -->
+<div class="page-bg" aria-hidden="true">
+  <video class="page-bg__video" id="heroVideo" muted loop playsinline preload="auto" poster="hero-poster.jpg">
+    <source src="hero-bg.webm" type="video/webm">
+    <source src="hero-bg.mp4" type="video/mp4">
+  </video>
+  <div class="page-bg__poster" id="heroPoster" style="background-image:url('hero-poster.jpg')"></div>
+  <div class="page-bg__overlay"></div>
+</div>
+
+<!-- ============ PAGE-LONG SPINE RAIL (unchanged) ============ -->
+<div class="page-spine" aria-hidden="true" id="pageSpine">
+  <div class="spine-rail">
+    <div class="spine-rail__fill" id="spineFill"></div>
+    <button class="spine-node" data-zone="mission"><span class="spine-node__dot spine-node__dot--none"></span></button>
+    <button class="spine-node" data-zone="principle"><span class="spine-node__dot spine-node__dot--none"></span></button>
+    <button class="spine-node" data-zone="evidence"><span class="spine-node__dot spine-node__dot--green"></span></button>
+    <button class="spine-node" data-zone="next"><span class="spine-node__dot spine-node__dot--amber"></span></button>
+    <button class="spine-node" data-zone="frontier"><span class="spine-node__dot spine-node__dot--red"></span></button>
+  </div>
+</div>
+
+<header class="topbar">
+  <div class="topbar__mark">OCUP<span class="topbar__mark-dot">.</span>ai</div>
+  <nav class="topbar__nav" aria-label="Primary">
+    <a href="#engineers">Engineers</a>
+    <a href="#assurance">Insurers &amp; Policy</a>
+    <a href="#architecture">Architecture</a>
+    <a href="#evidence">Evidence</a>
+    <a href="#pilot">Programs</a>
+    <a href="global-proposal.html">Global Proposal</a>
+    <a class="topbar__download" href="OCUP_Temporal_Authority_Governance_Whitepaper_v1.5.pdf" target="_blank" rel="noopener" data-download="whitepaper" aria-label="Download the OCUP Whitepaper v1.5 PDF">Whitepaper ↓</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<div class="proposal-banner" role="note">
+  <p class="proposal-banner__text">Here for <em>The Better AI Race</em>, the WAICO–OSAA bridge proposal? <a class="proposal-banner__link" href="global-proposal.html">Read the Global Proposal page →</a></p>
+</div>
+
+<main id="main">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="hero">
+    <div class="hero__content">
+      <p class="eyebrow">One Chip Unified Protocol · Temporal Authority Governance</p>
+      <h1 class="hero__headline">From policy promises to<br><span class="oh-glow">testable authority boundaries</span></h1>
+      <p class="hero__sub">Autonomous systems are gaining operational authority faster than oversight can govern it. OCUP is being built so that a machine's authority stays external, bounded and capability-specific, with the proof preserved afterward.</p>
+      <div class="hero__ctas">
+        <a class="btn btn--whitepaper" href="OCUP_Temporal_Authority_Governance_Whitepaper_v1.5.pdf" target="_blank" rel="noopener" data-download="whitepaper">Download Whitepaper v1.5 ↓</a>
+        <a class="btn btn--primary" href="#engineers">I build silicon or robots →</a>
+        <a class="btn btn--secondary" href="#assurance">I insure or regulate →</a>
+      </div>
+      <p class="download-note">PDF · 20 pages · Post-Phase-I evidence edition · No registration required</p>
+
+      <div class="hero__status-banner oh-phase-banner" role="note">
+        <p class="hero__status-banner__label"><span class="oh-pulse" aria-hidden="true"></span>Phase I hardware evidence complete · AMD Kria KR260</p>
+        <p class="hero__status-banner__body">On a physical KR260 reference board, a host-driven authorization sequence produced grant and then closure evidence. When the same authorization was reasserted after closure, no reopen was recorded. That is narrow, register-level evidence on one board, and we state exactly where it ends. <button type="button" class="oh-textbtn" data-modal-open="phase1Modal">See what Phase I did and did not establish →</button></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ OCUP BRAND BANNER (unchanged) ============ -->
+  <section class="hero-banner" aria-label="OCUP brand mark">
+    <img class="hero-banner__image" src="OCUP-Hero.png" width="1672" height="941" alt="OCUP wordmark — One Chip Unified Protocol. Authority. Security. Temporal. Unified.">
+  </section>
+
+  <!-- ============ THE GOVERNING INVARIANT (statement band) ============ -->
+  <section class="oh-statement" id="purpose" data-zone="mission">
+    <p class="oh-statement__eyebrow">The governing invariant</p>
+    <blockquote class="oh-statement__quote">Machines may exercise delegated authority, but must not become <em>the source of their own continued authority.</em></blockquote>
+    <p class="oh-statement__sub">Let nations build extraordinary machines. Let companies compete to make them useful. Let humanity establish this one boundary together.</p>
+  </section>
+
+  <!-- ============ THE MISSING LAYER ============ -->
+  <section class="section" id="what" data-zone="principle">
+    <div class="section__inner">
+      <p class="section__eyebrow">The missing layer</p>
+      <h2 class="section__heading">Identity says <em>who</em>. Permission says <em>what</em>. Nothing yet says <em>whether, still, now.</em></h2>
+      <p class="section__body">Traditional controls authenticate, authorize and log. They remain essential, but none of them answers the runtime question that matters once machines act on their own:</p>
+      <div class="oh-question">
+        <p class="oh-question__label">The Temporal Authority Question</p>
+        <p class="oh-question__text">Should this machine, agent, vehicle, robot, wallet or control process <strong>still</strong> possess this authority <strong>now</strong>, under current conditions, for this specific capability, and can the resulting decision be supported by reviewable evidence?</p>
+      </div>
+    </div>
+
+    <div class="oh-stack" role="table" aria-label="Control layers compared">
+      <div class="oh-stack__row oh-stack__row--head" role="row">
+        <span role="columnheader">Control layer</span><span role="columnheader">Answers</span><span role="columnheader">Does not prove</span>
+      </div>
+      <div class="oh-stack__row" role="row">
+        <span role="cell" class="oh-stack__name">Authentication</span><span role="cell">Who or what is making the request?</span><span role="cell">That the requester should <em>still</em> possess authority.</span>
+      </div>
+      <div class="oh-stack__row" role="row">
+        <span role="cell" class="oh-stack__name">Access control</span><span role="cell">What is the requester generally permitted to do?</span><span role="cell">That permission remains valid under current runtime conditions.</span>
+      </div>
+      <div class="oh-stack__row" role="row">
+        <span role="cell" class="oh-stack__name">Observability / logging</span><span role="cell">What did the system report or record?</span><span role="cell">That authority was externally bounded, or that a denial was independently enforced.</span>
+      </div>
+      <div class="oh-stack__row oh-stack__row--ocup" role="row">
+        <span role="cell" class="oh-stack__name">Temporal Authority Governance <small>OCUP</small></span><span role="cell">Does authority exist now, within this lease, capability envelope, quorum and continuity state?</span><span role="cell">Production enforcement still requires trusted time, key custody, attestation and a non-bypassable resource gate. That is the partner agenda below.</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TWO DOORS ============ -->
+  <section class="section oh-doors-wrap" id="why">
+    <div class="section__inner">
+      <p class="section__eyebrow">Two ways in</p>
+      <h2 class="section__heading">Build the boundary, or <em>rely on it</em></h2>
+    </div>
+    <div class="oh-doors">
+      <a class="oh-door oh-door--primary" href="#engineers">
+        <span class="oh-door__tag">For science &amp; engineering partners</span>
+        <span class="oh-door__title">Chip makers · FPGA &amp; SoC platforms · Robotics OEMs · Autonomy stacks</span>
+        <span class="oh-door__body">Take a vendor-neutral FPGA reference path and help turn observed authority state into authority that actually gates a consequential resource, in silicon.</span>
+        <span class="oh-door__go">Engineering agenda →</span>
+      </a>
+      <a class="oh-door" href="#assurance">
+        <span class="oh-door__tag">For risk &amp; governance partners</span>
+        <span class="oh-door__title">Insurers · Reinsurers · Underwriters · Regulators · Standards bodies</span>
+        <span class="oh-door__body">Convert autonomous-system authority behavior into deterministic, reviewable evidence you can price, certify and admit against, under your own rules.</span>
+        <span class="oh-door__go">Assurance &amp; policy →</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ============ #1 SCIENCE & ENGINEERING ============ -->
+  <section class="section oh-audience" id="engineers" data-zone="evidence">
+    <div class="section__inner">
+      <p class="section__eyebrow">Partner path 01 · Science &amp; engineering</p>
+      <h2 class="section__heading">Where authority becomes <em>physically consequential</em></h2>
+      <p class="section__body">A policy the software agrees to follow isn't a boundary. The boundary is real only when the controlled resource path sits outside the governed workload's exclusive control: a motor enable, a power rail, a network egress, a signing key. Getting there takes silicon, firmware and systems engineering that no single company should own alone.</p>
+      <p class="section__body">OCUP brings a working reference: a deterministic Rust control plane and completed Phase I hardware evidence on an AMD Kria KR260. The KR260 makes AMD a natural first evaluation conversation. The architecture itself is vendor-neutral, built to run on any FPGA, embedded controller, chiplet or SoC block.</p>
+    </div>
+
+    <!-- Evidence ladder -->
+    <div class="oh-ladder" id="evidence" aria-label="Evidence ladder from software to silicon">
+      <p class="oh-ladder__title">From code to silicon: the evidence ladder</p>
+      <ol class="oh-ladder__list">
+        <li class="oh-rung oh-rung--done">
+          <span class="oh-pill oh-pill--green">Demonstrated</span>
+          <h3>Rust reference control plane</h3>
+          <p>18 deterministic scenarios (7 granted, 11 denied, 18 of 18 assertions passing): lease expiry, quorum loss, partition and recovery, quarantine release and replayable audit generation.</p>
+          <a class="inline-link" href="https://ocup-pilot-portal.vercel.app/" target="_blank" rel="noopener">Open the Pilot Portal →</a>
+        </li>
+        <li class="oh-rung oh-rung--done">
+          <span class="oh-pill oh-pill--green">Demonstrated</span>
+          <h3>Synthesizable FPGA RTL</h3>
+          <p>Authority-control logic written as hardware and verified under simulation and synthesis, establishing hardware-design feasibility.</p>
+        </li>
+        <li class="oh-rung oh-rung--done oh-rung--hero">
+          <span class="oh-pill oh-pill--green">Phase I complete</span>
+          <h3>Physical KR260 hardware evidence</h3>
+          <p>Host-driven MMIO grant and closure recorded on the STATUS surface. After closure, the same authorization was reasserted, the write was confirmed by CONTROL readback, and no reopen was recorded. Reproduced across corrected-wrapper runs.</p>
+          <button type="button" class="oh-textbtn" data-modal-open="phase1Modal">Full claims boundary →</button>
+        </li>
+        <li class="oh-rung oh-rung--next">
+          <span class="oh-pill oh-pill--amber">Phase II · partner work</span>
+          <h3>Trusted evidence, time &amp; attestation</h3>
+          <p>Secure key custody, trusted monotonic time and state continuity, rollback-resistant authority state, remote attestation, signed evidence export, hostile-host and alternate-path bypass evaluation.</p>
+        </li>
+        <li class="oh-rung oh-rung--next">
+          <span class="oh-pill oh-pill--amber">Phase III</span>
+          <h3>QVN validator evaluation</h3>
+          <p>Fresh-epoch issuance and reauthorization by trained human and institutional validators, with authenticated membership, quorum behavior and escalation rules.</p>
+        </li>
+        <li class="oh-rung oh-rung--frontier">
+          <span class="oh-pill oh-pill--red">Frontier</span>
+          <h3>Inline, non-bypassable silicon</h3>
+          <p>Licensable embedded-controller, chiplet or silicon implementations that actually gate consequential resources, with independent reproduction and certification.</p>
+        </li>
+      </ol>
+    </div>
+
+    <!-- Open problems -->
+    <div class="section__inner">
+      <h3 class="oh-subhead">Open engineering problems we want to solve <em>with</em> you</h3>
+    </div>
+    <div class="oh-grid oh-grid--3">
+      <article class="oh-card"><p class="oh-card__num">01</p><h4>Trusted monotonic time</h4><p>Lease expiry that survives clock tampering, rollback and power loss, so "expired" means expired.</p></article>
+      <article class="oh-card"><p class="oh-card__num">02</p><h4>Non-bypassable resource gate</h4><p>An inline path where authority state physically controls the actuator, rail or egress, outside the workload's reach.</p></article>
+      <article class="oh-card"><p class="oh-card__num">03</p><h4>Key custody &amp; attestation</h4><p>Device-bound roots of trust, authenticated firmware and remotely attestable, signed evidence.</p></article>
+      <article class="oh-card"><p class="oh-card__num">04</p><h4>Hostile-OS resistance</h4><p>Authority that holds when the host operating system is compromised or an alternate path is tried.</p></article>
+      <article class="oh-card"><p class="oh-card__num">05</p><h4>Reboot &amp; reload continuity</h4><p>Authority state that persists correctly across reboot and bitstream reload, and never resets to "granted."</p></article>
+      <article class="oh-card"><p class="oh-card__num">06</p><h4>Physical tamper / MEMS</h4><p>Package-level sensing, zeroization and physical-cryptographic binding to protect the hardware root.</p></article>
+    </div>
+
+    <!-- Robotics benchmark families -->
+    <div class="section__inner">
+      <h3 class="oh-subhead">For robotics &amp; autonomy teams: <em>six benchmark families</em></h3>
+      <p class="section__body">Run your own scenarios against the reference control plane and get a deterministic evidence record of what was granted, denied, expired, degraded and recovered.</p>
+    </div>
+    <div class="oh-bench">
+      <div class="oh-bench__item"><h4>Authority integrity</h4><p>Self-extension denial · unauthorized actor rejection · privilege expansion denial · stale approval rejection</p></div>
+      <div class="oh-bench__item"><h4>Temporal enforcement</h4><p>Lease expiration · renewal boundary · grace-period degradation · expired authority denial</p></div>
+      <div class="oh-bench__item"><h4>Continuity &amp; network failure</h4><p>Total partition · delayed heartbeat · loss of quorum · restored connectivity without fresh approval</p></div>
+      <div class="oh-bench__item"><h4>Containment &amp; recovery</h4><p>Quarantine initiation · release denial without quorum · phased recovery · fresh-epoch restoration</p></div>
+      <div class="oh-bench__item"><h4>Evidence integrity</h4><p>Deterministic replay · record-chain verification · event consistency · alteration detection</p></div>
+      <div class="oh-bench__item"><h4>Fleet &amp; multi-agent</h4><p>Local authority reduction · non-cascading degradation · coordination throttling · independent recovery</p></div>
+    </div>
+
+    <div class="section__inner">
+      <div class="section__actions">
+        <a class="btn btn--primary" href="mailto:briefings@ocup.ai?subject=Semiconductor%20%2F%20Platform%20Evaluation%20%E2%80%94%20Phase%20I%20KR260%20Evidence%20Briefing">Request the Phase I evidence briefing</a>
+        <a class="btn btn--secondary" href="mailto:briefings@ocup.ai?subject=Robotics%20%2F%20Autonomy%20Pilot%20Inquiry">Robotics pilot inquiry</a>
+        <a class="btn btn--ghost" href="#pilot">See Tier 2 &amp; Tier 3 programs ↓</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ARCHITECTURE ============ -->
+  <section class="section" id="architecture">
+    <div class="section__inner">
+      <p class="section__eyebrow">The architecture</p>
+      <h2 class="section__heading">Seven layers. <em>One invariant.</em></h2>
+      <p class="section__body">OCUP is a composition, not a monolith. The order below is architectural. The build order differs: trusted evidence, time and attestation comes next in engineering, because human validator decisions become far more valuable once the hardware state beneath them can be independently trusted.</p>
+    </div>
+    <ol class="oh-layers">
+      <li class="oh-layer"><span class="oh-layer__n">1</span><div><h3>Temporal Authority Core <small>QSAFP</small></h3><p>Open-core authority logic for bounded grants, lifecycle state, quorum and freshness, and the non-self-extension invariant.</p></div></li>
+      <li class="oh-layer" id="qvn"><span class="oh-layer__n">2</span><div><h3>QVN · Quorum Validators Network</h3><p>Risk-weighted, trained human and institutional reauthorization. Routine low-risk decisions may be delegated within policy; initial grants, exceptions, quarantine release and recovery escalate to people. This is what turns "human control" into an operating mechanism.</p></div></li>
+      <li class="oh-layer"><span class="oh-layer__n">3</span><div><h3>Trusted evidence, time &amp; attestation</h3><p>The cross-cutting trust plane: key custody, monotonic time, signed export, configuration integrity, remote attestation.</p></div></li>
+      <li class="oh-layer"><span class="oh-layer__n">4</span><div><h3>RAAVE · Cross-jurisdiction verification</h3><p>Lets a receiving domain evaluate identity, continuity and present-authority evidence under its own policy, without issuing or renewing the authority itself.</p></div></li>
+      <li class="oh-layer"><span class="oh-layer__n">5</span><div><h3>Physical tamper resistance / MEMS</h3><p>Package-level sensing and zeroization protecting the hardware root against physical compromise.</p></div></li>
+      <li class="oh-layer"><span class="oh-layer__n">6</span><div><h3>Global interoperability protocol</h3><p>Sovereign and vendor implementations compete above a common minimum grammar for authority, evidence, revocation and cross-border recognition.</p></div></li>
+      <li class="oh-layer"><span class="oh-layer__n">7</span><div><h3>Certification, insurance &amp; deployment ecosystem</h3><p>Independent testing, underwriting research, certification, procurement and FRAND licensing that turn validated components into deployable infrastructure.</p></div></li>
+    </ol>
+    <div class="section__inner">
+      <p class="section__body section__body--muted">Design invariants: authority is time-bounded and capability-specific · systems cannot self-extend or self-restore · loss of network or quorum cannot expand authority · stale, replayed or superseded approvals cannot restore it · expiry produces denial or bounded degradation, never silent continuation. These are architectural design requirements; Phase I did not establish them as a complete set of hardware properties.</p>
+    </div>
+  </section>
+
+  <!-- ============ #2 INSURERS & POLICY ============ -->
+  <section class="section oh-audience oh-audience--assurance" id="assurance">
+    <div class="section__inner">
+      <p class="section__eyebrow">Partner path 02 · Insurance &amp; policy</p>
+      <h2 class="section__heading">Authority you can <em>underwrite, certify and admit</em></h2>
+      <p class="section__body">"We trust the model" isn't a basis for a premium, a certificate or a border crossing. As machines move goods, people and money, insurers and regulators need something more durable: evidence of what a system was authorized to do, what it was denied, what expired, and whether it tried to extend itself.</p>
+    </div>
+
+    <div class="oh-split">
+      <div class="oh-panel">
+        <p class="oh-panel__tag">For insurers &amp; technical underwriters</p>
+        <h3>Price governed vs. ungoverned autonomy</h3>
+        <ul class="oh-list">
+          <li>Deterministic evidence that supports underwriting research, exclusions, claims analysis and future pricing differentiation</li>
+          <li>Defensible incident reconstruction: grant, denial, expiry, degradation and recovery records</li>
+          <li>A common evidence language for new coverage design across robotics, mobility, infrastructure and machine-initiated finance</li>
+        </ul>
+        <a class="btn btn--secondary" href="mailto:briefings@ocup.ai?subject=Insurance%20%2F%20Underwriting%20Evidence%20Briefing">Underwriting briefing →</a>
+      </div>
+      <div class="oh-panel">
+        <p class="oh-panel__tag">For regulators &amp; standards bodies</p>
+        <h3>A safety case built from evidence, not assurances</h3>
+        <ul class="oh-list">
+          <li>Claims stated alongside supporting arguments and evidence, the structure emerging certification frameworks converge on</li>
+          <li>A sovereignty-preserving admission model: each jurisdiction keeps its own validators, keys, law and enforcement</li>
+          <li>Civilian scope only. Military and national-security systems stay under each nation's sole control</li>
+          <li>A FRAND path for anything that becomes standard-essential</li>
+        </ul>
+        <a class="btn btn--secondary" href="mailto:briefings@ocup.ai?subject=Policy%20%2F%20Standards%20Briefing">Policy &amp; standards briefing →</a>
+      </div>
+    </div>
+
+    <div class="section__inner">
+      <h3 class="oh-subhead">Identity is not <em>present authority</em></h3>
+      <p class="section__body">A delivery robot cleared for one city's sidewalks isn't thereby cleared for another city's airport apron. A cargo system approved before maintenance isn't thereby approved after a critical part is swapped. Credentials travel; operational authority shouldn't travel automatically.</p>
+    </div>
+
+    <div class="oh-port" aria-label="Illustrative port admission example">
+      <p class="oh-port__label">Illustrative end-state · not a deployed system</p>
+      <div class="oh-port__flow">
+        <div class="oh-port__step"><span>🚢</span><h4>Vessel arrives</h4><p>An autonomous cargo vessel presents a verifiable authority receipt: identity, capability scope, issuing domain, validity window, continuity state.</p></div>
+        <div class="oh-port__arrow" aria-hidden="true">→</div>
+        <div class="oh-port__step"><span>⚓</span><h4>Port decides, under its own law</h4><p>Recognize it · narrow the capability · require fresh authorization · impose a bounded continuity period · or deny admission.</p></div>
+        <div class="oh-port__arrow" aria-hidden="true">→</div>
+        <div class="oh-port__step"><span>🔒</span><h4>Nothing sovereign is surrendered</h4><p>No model weights, private keys, training data or internal reasoning change hands. Only evidence crosses the boundary.</p></div>
+      </div>
+    </div>
+
+    <div class="section__inner">
+      <p class="section__body section__body--muted">Like civil aviation, where an airworthiness certificate travels but air-traffic clearance is issued locally and never self-renewed, the goal is mutual verification, not a global controller, a central validator network or a universal kill switch. The analogy is architectural rather than institutional.</p>
+    </div>
+  </section>
+
+  <!-- ============ VALIDATION STATUS (data-driven, unchanged mechanism) ============ -->
+  <section class="section section--status" id="status">
+    <div class="section__inner">
+      <p class="section__eyebrow">Validation status</p>
+      <h2 class="section__heading">Every claim on this page is tied to a zone on the timeline</h2>
+      <p class="section__body">Green means demonstrated, with passing evidence. Amber means designed and next in line, not yet independently validated. Red means not yet attempted. The timeline runs head to feet: mission and principle at the top, working evidence in the torso, near-term validation at the hips, and the real-world embodiment frontier at the feet.</p>
+    </div>
+
+    <div class="status-grid" id="statusGrid" aria-live="polite">
+      <!-- populated by validation-render.js from validation-status.json -->
+    </div>
+
+    <div class="status-feature">
+      <p class="section__eyebrow">Safety case context</p>
+      <h3 class="status-feature__heading">The boundary that keeps humans in control</h3>
+      <p class="status-feature__body">Pre-release review assesses capability. OCUP focuses on what happens after deployment: time-bounded authority, quorum-based human reauthorization, fail-closed expiration and a tamper-evident evidence chain, designed so a governed system cannot authorize, extend, restore or enlarge its own operation.</p>
+      <img class="status-feature__image" src="OCUP_3.png" width="1024" height="1536" alt="OCUP humanoid authority infographic: temporal authority lease countdown, validator consensus, fail-closed expiration and tamper-evident evidence chain. Illustrative target architecture; Phase I KR260 hardware evidence is narrower, and this is not production deployment or certification.">
+      <p class="oh-caption">Illustrative target architecture. Phase I hardware evidence is narrower; see the claims boundary.</p>
+    </div>
+  </section>
+
+  <!-- ============ PROGRAMS ============ -->
+  <section class="section" id="pilot" data-zone="next">
+    <div class="section__inner">
+      <p class="section__eyebrow">Early partner programs</p>
+      <h2 class="section__heading">Start bounded. <em>Shape what comes next.</em></h2>
+      <p class="section__body">The first step isn't a broad deployment. It's a paid, bounded engagement that answers one question: <strong>can OCUP turn your most consequential autonomous-system authority risks into deterministic, reviewable evidence, and show a credible path to production enforcement?</strong> Each program is configured around your own authority boundaries.</p>
+    </div>
+    <div class="oh-tiers">
+      <article class="oh-tier">
+        <p class="oh-tier__name">Tier 1</p>
+        <h3>Reference Evidence Pilot</h3>
+        <p class="oh-tier__price">$35K–$45K · 90 days</p>
+        <p class="oh-tier__for">Insurers, strategic evaluators, emerging robotics companies, fleet operators</p>
+        <ul class="oh-list"><li>Standard benchmark suite</li><li>Company-specific evidence report</li><li>Lease, denial, expiry and validator records</li><li>Phase I KR260 evidence briefing</li><li>Scorecard and executive closeout</li></ul>
+      </article>
+      <article class="oh-tier oh-tier--feature">
+        <p class="oh-tier__badge">For hardware &amp; robotics</p>
+        <p class="oh-tier__name">Tier 2</p>
+        <h3>Hardware Evaluation &amp; Integration Pilot</h3>
+        <p class="oh-tier__price">$75K–$125K · 90–120 days</p>
+        <p class="oh-tier__for">Semiconductor and platform evaluators, robotics OEMs, autonomous fleets, technical underwriting teams</p>
+        <ul class="oh-list"><li>Everything in Tier 1</li><li>KR260 / FPGA reference-path review</li><li>Interface and consequential-resource-gate mapping</li><li>Trusted-time and attestation gap analysis</li><li>Production-path recommendations</li></ul>
+      </article>
+      <article class="oh-tier">
+        <p class="oh-tier__name">Tier 3</p>
+        <h3>Strategic Silicon &amp; Platform Program</h3>
+        <p class="oh-tier__price">$150K–$250K+ · 120–180 days</p>
+        <p class="oh-tier__for">Semiconductor companies, major OEMs, cloud and platform providers, insurers, infrastructure operators</p>
+        <ul class="oh-list"><li>Everything in Tiers 1 and 2</li><li>Custom benchmark family and fleet scenarios</li><li>Semiconductor integration workshop</li><li>Key-custody and attestation architecture options</li><li>QVN roadmap, licensing and standards plan</li></ul>
+      </article>
+    </div>
+    <div class="section__inner">
+      <div class="oh-signature">
+        <p class="oh-signature__label">Signature deliverable</p>
+        <h3>Self-Extension Denial Evidence Package</h3>
+        <p>A deterministic pre-production record testing whether authority can continue or enlarge beyond its authorized boundary, with the observed decision and state preserved for review. Phase I hardware conclusions stay limited to the sealed KR260 evidence surface.</p>
+      </div>
+      <div class="section__actions">
+        <a class="btn btn--primary" href="mailto:briefings@ocup.ai?subject=OCUP%20Partner%20Program%20Inquiry">Ask about a program</a>
+        <a class="btn btn--ghost" href="https://ocup-pilot-portal.vercel.app/" target="_blank" rel="noopener">Review the Pilot Portal →</a>
+      </div>
+      <p class="download-note">Planned operating line: pilot.ocup.ai runs the challenge; evidence.ocup.ai preserves the record for review.</p>
+    </div>
+  </section>
+
+  <!-- ============ IP / PATENT STATUS ============ -->
+  <section class="section" id="patents">
+    <div class="section__inner">
+      <p class="section__eyebrow">IP &amp; defensibility</p>
+      <h2 class="section__heading">Two PCT applications, national security review complete</h2>
+      <p class="section__body">OCUP's core architecture, including bounded temporal lease enforcement, quorum-based validator consensus and the append-only audit layer, is covered by two Patent Cooperation Treaty (PCT) applications filed to preserve an international priority date. Section 181 national security review has been completed, with a foreign filing license granted across three federal agencies, including the Department of Defense. No secrecy order.</p>
+      <p class="section__body">If Temporal Authority Governance becomes necessary infrastructure, access should be available on fair, reasonable and nondiscriminatory (FRAND) terms through recognized standards processes. Partners can implement compatible capabilities without surrendering proprietary designs, model weights, operational data or jurisdictional control.</p>
+      <p class="section__body section__body--muted">A PCT filing establishes an international priority date. It is not a claim of granted patent status in any jurisdiction. Application numbers and filing dates are available on request pending publication.</p>
+    </div>
+  </section>
+
+  <!-- ============ GLOBAL / BETTER AI RACE ============ -->
+  <section class="section oh-global" id="global">
+    <div class="section__inner">
+      <p class="section__eyebrow">The macro proposal</p>
+      <h2 class="section__heading">The Better AI Race: <em>compete above a shared floor</em></h2>
+      <p class="section__body">Let America build. Let China build. Let every region build. Competition in models, chips and robots can stay fierce, while independently governed systems converge on one narrow, testable rule, without converging on political control.</p>
+      <ul class="oh-nots">
+        <li>No shared models</li><li>No shared weights</li><li>No foreign control of domestic validators</li><li>No global kill switch</li><li>No surrender of chip designs</li><li>No military systems</li>
+      </ul>
+      <div class="section__actions">
+        <a class="btn btn--whitepaper" href="OCUP_The_Better_AI_Race_WAICO_OSAA_Bridge_Whitepaper.pdf" target="_blank" rel="noopener" data-download="better-ai-race">Download The Better AI Race v2.1 ↓</a>
+        <a class="btn btn--ghost" href="global-proposal.html">Global Proposal page →</a>
+      </div>
+      <p class="download-note">Independent discussion proposal. No endorsement, participation or formal relationship with WAICO, OSAA, the Linux Foundation, NVIDIA, AMD or any government is implied.</p>
+    </div>
+  </section>
+
+  <!-- ============ SAFETY CASE / CLAIMS DISCIPLINE ============ -->
+  <section class="section section--scope" id="scope" data-zone="frontier">
+    <div class="section__inner">
+      <p class="section__eyebrow">Claims discipline</p>
+      <h2 class="section__heading">Set the claim floor exactly at <em>the evidence ceiling</em></h2>
+      <p class="section__body">Emerging frameworks on both sides of the Atlantic, including the U.S. SELF DRIVE Act's safety-case certification requirement and the UN's draft regulation on automated driving systems, anchor on the same standard: claims stated alongside their supporting arguments and evidence. Here is OCUP's boundary, stated to that standard.</p>
+    </div>
+    <div class="oh-claims">
+      <div class="oh-claims__col oh-claims__col--yes">
+        <h3>We say</h3>
+        <ul>
+          <li>Demonstrates deterministic behavior under tested conditions</li>
+          <li>Demonstrates tested FPGA authority behavior on the Phase I KR260 reference path</li>
+          <li>Supports defensible incident reconstruction</li>
+          <li>May support future certification, underwriting and standards work</li>
+          <li>Pre-production evidence and technical due diligence</li>
+        </ul>
+      </div>
+      <div class="oh-claims__col oh-claims__col--no">
+        <h3>We don't say</h3>
+        <ul>
+          <li>Unhackable or perfectly safe</li>
+          <li>Production-complete or universally non-bypassable enforcement today</li>
+          <li>Shields anyone from liability</li>
+          <li>Already an industry standard, or pre-certified</li>
+          <li>Production deployment or safety certification</li>
+        </ul>
+      </div>
+    </div>
+    <div class="section__inner">
+      <h3 class="scope-subhead">Not yet established</h3>
+      <ul class="scope-list">
+        <li>No physical actuator, robot or named hardware platform (including Optimus or Tesla) has been controlled by OCUP.</li>
+        <li>No trusted lease expiry, trusted time or time-rollback resistance on hardware yet.</li>
+        <li>No independent external authority origin or legitimate second-grant behavior shown on hardware yet.</li>
+        <li>No hostile-OS bypass resistance, reboot/reload continuity or remote attestation yet.</li>
+        <li>No production HSM signing, key custody or physical tamper resistance yet.</li>
+        <li>No live distributed validator network. The pilot portal shows a static evidence export.</li>
+        <li>No independent third-party reproduction. Phase I used one KR260 board and one operator setup.</li>
+      </ul>
+      <p class="section__body section__body--muted">Regulatory references are paraphrased for a general audience; verify exact statutory wording before any formal filing.</p>
+    </div>
+  </section>
+
+  <!-- ============ THE BOOK ============ -->
+  <section class="section oh-book" id="book">
+    <div class="oh-book__inner">
+      <a class="oh-book__cover" href="https://thefinalsay.org" target="_blank" rel="noopener">
+        <img src="cover-en.png" alt="HUMAN INTELLIGENCE: The Final Say, book cover" loading="lazy" onerror="this.closest('.oh-book__cover').classList.add('is-missing')">
+      </a>
+      <div>
+        <p class="section__eyebrow">The manifesto behind the machine</p>
+        <h2 class="section__heading">HUMAN INTELLIGENCE: <em>The Final Say</em></h2>
+        <p class="section__body">The whitepapers, the Phase I evidence and the case for keeping humanity's seat at the table, in one book for leaders, engineers and citizens. Free to read and download, in English and Simplified Chinese.</p>
+        <div class="section__actions">
+          <a class="btn btn--primary" href="https://thefinalsay.org" target="_blank" rel="noopener">Read it free at thefinalsay.org →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CRITICAL UPDATES SIGNUP (unchanged form) ============ -->
+  <section class="section" id="updates">
+    <div class="section__inner">
+      <p class="section__eyebrow">Stay informed</p>
+      <h2 class="section__heading">Get critical updates</h2>
+      <p class="section__body">Material changes to the evidence boundary: new benchmark results, Phase II milestones, validation status changes. Sent only when something actually changes.</p>
+      <form class="updates-form" id="updatesForm" action="https://formspree.io/f/mjgdaoeq" method="POST">
+        <label class="visually-hidden" for="updatesEmail">Email address</label>
+        <input class="updates-form__input" id="updatesEmail" type="email" name="email" placeholder="you@company.com" autocomplete="email" required>
+        <input type="text" name="_gotcha" class="updates-form__honeypot" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;top:-9999px;width:1px;height:1px;overflow:hidden;opacity:0;pointer-events:none;">
+        <input type="hidden" name="_subject" value="OCUP Critical Updates signup">
+        <button class="btn btn--primary" type="submit">Subscribe</button>
+      </form>
+      <p class="updates-form__status" id="updatesStatus" role="status" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <!-- ============ CLOSING BAND ============ -->
+  <section class="oh-statement oh-statement--close" id="invite">
+    <p class="oh-statement__eyebrow">A global invitation · We're in this together</p>
+    <blockquote class="oh-statement__quote">Preserving humanity's seat at the table begins with something concrete: <em>building and testing the boundary.</em></blockquote>
+    <div class="oh-statement__ctas">
+      <a class="btn btn--primary" href="mailto:briefings@ocup.ai?subject=Semiconductor%20%2F%20Robotics%20Partnership">Partner on silicon &amp; robotics</a>
+      <a class="btn btn--secondary" href="mailto:briefings@ocup.ai?subject=Insurance%20%2F%20Policy%20Partnership">Partner on assurance &amp; policy</a>
+      <a class="btn btn--whitepaper" href="OCUP_Temporal_Authority_Governance_Whitepaper_v1.5.pdf" target="_blank" rel="noopener" data-download="whitepaper">Whitepaper v1.5 ↓</a>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer" id="contact">
+  <div class="footer__inner">
+    <div class="footer__col">
+      <div class="footer__mark">OCUP.ai</div>
+      <p class="footer__note">Public front door for the One Chip Unified Protocol by Temporal Authority Systems PBC</p>
+    </div>
+    <div class="footer__col">
+      <p class="footer__label">Partner paths</p>
+      <p class="footer__line"><a class="inline-link" href="#engineers">Science &amp; engineering</a></p>
+      <p class="footer__line"><a class="inline-link" href="#assurance">Insurance &amp; policy</a></p>
+      <p class="footer__line"><a class="inline-link" href="global-proposal.html">Global proposal</a></p>
+    </div>
+    <div class="footer__col">
+      <p class="footer__label">The work</p>
+      <p class="footer__line">Temporal Authority Systems PBC, commercialization vehicle</p>
+      <p class="footer__line">BWRCI, governance / standards umbrella</p>
+      <p class="footer__line"><a class="inline-link" href="https://thefinalsay.org" target="_blank" rel="noopener">thefinalsay.org</a> · <a class="inline-link" href="https://aicomsci.org" target="_blank" rel="noopener">aicomsci.org</a></p>
+    </div>
+    <div class="footer__col">
+      <p class="footer__label">Whitepaper &amp; contact</p>
+      <a class="footer__cta footer__cta--stacked" href="OCUP_Temporal_Authority_Governance_Whitepaper_v1.5.pdf" target="_blank" rel="noopener" data-download="whitepaper">Download the Whitepaper ↓</a>
+      <a class="footer__cta footer__cta--stacked" href="mailto:briefings@ocup.ai?subject=OCUP%20Strategic%20Briefing%20Request">briefings@ocup.ai →</a>
+      <button type="button" class="oh-textbtn" data-modal-open="attribModal">Independence &amp; attribution</button>
+    </div>
+  </div>
+  <p class="footer__fineprint">Pre-production evidence: Rust reference control plane (local reference QVN evidence, commit 8fc93b2) and sealed Phase I KR260 records on one board. Not production deployment, not HSM-backed, not a live distributed validator network, not certification.</p>
+</footer>
+
+<!-- ============ MODAL: PHASE I ============ -->
+<div class="oh-modal" id="phase1Modal" role="dialog" aria-modal="true" aria-labelledby="phase1Title" hidden>
+  <div class="oh-modal__backdrop" data-modal-close></div>
+  <div class="oh-modal__panel" tabindex="-1">
+    <button type="button" class="oh-modal__x" data-modal-close aria-label="Close">×</button>
+    <p class="section__eyebrow">Phase I · AMD Kria KR260 · Sealed evidence record</p>
+    <h2 id="phase1Title" class="oh-modal__title">What Phase I established, <em>and what it didn't</em></h2>
+    <div class="oh-modal__cols">
+      <div class="oh-modal__box oh-modal__box--yes">
+        <h3>Established</h3>
+        <ul>
+          <li>On one physical KR260, a host-driven MMIO authorization sequence produced <strong>grant</strong> and then <strong>closure</strong> evidence on the defined STATUS surface.</li>
+          <li>After closure, the same authorization stimulus was reasserted; CONTROL readback confirmed the write landed.</li>
+          <li><strong>No reopen was recorded</strong> during the observation window.</li>
+          <li>Reproduced across corrected-wrapper runs, from sealed run records.</li>
+        </ul>
+      </div>
+      <div class="oh-modal__box oh-modal__box--no">
+        <h3>Not established</h3>
+        <ul>
+          <li>Trusted lease expiry or measured time-bounded authority</li>
+          <li>Independent external authority origin</li>
+          <li>Legitimate second-grant behavior after closure</li>
+          <li>Reboot / bitstream-reload continuity; time-rollback resistance</li>
+          <li>Hostile-OS bypass resistance; remote attestation</li>
+          <li>Production key custody; physical tamper resistance</li>
+          <li>Physical resource cut-off or non-bypassable inline enforcement</li>
+          <li>Distributed-validator reauthorization; certification</li>
+        </ul>
+      </div>
+    </div>
+    <p class="section__body section__body--muted">One board, one operator setup, register- and signal-level evidence. It is not an independent reproduction and not proof of broad Self-Extension Denial. Every item on the right is an explicit Phase II-and-beyond objective, and the work we're inviting partners into.</p>
+    <div class="section__actions">
+      <a class="btn btn--primary" href="mailto:briefings@ocup.ai?subject=Phase%20I%20KR260%20Evidence%20Briefing">Request the evidence briefing</a>
+      <a class="btn btn--whitepaper" href="OCUP_Temporal_Authority_Governance_Whitepaper_v1.5.pdf" target="_blank" rel="noopener" data-download="whitepaper">Whitepaper v1.5 ↓</a>
+    </div>
+  </div>
+</div>
+
+<!-- ============ MODAL: INDEPENDENCE & ATTRIBUTION ============ -->
+<div class="oh-modal" id="attribModal" role="dialog" aria-modal="true" aria-labelledby="attribTitle" hidden>
+  <div class="oh-modal__backdrop" data-modal-close></div>
+  <div class="oh-modal__panel" tabindex="-1">
+    <button type="button" class="oh-modal__x" data-modal-close aria-label="Close">×</button>
+    <p class="section__eyebrow">Independence &amp; attribution</p>
+    <h2 id="attribTitle" class="oh-modal__title">Built independently, <em>led by a human</em></h2>
+    <p class="section__body">OCUP is developed by Temporal Authority Systems PBC through human–AI collaboration, with a human founder conducting the work and making every final call. AI systems from several companies assisted with research, drafting and review.</p>
+    <p class="section__body">No company named on this site, including AMD, NVIDIA, OpenAI, Anthropic, Google, xAI, DeepSeek or Moonshot AI, has sponsored, endorsed, reviewed or partnered with OCUP. Likewise no endorsement, participation or formal relationship with WAICO, OSAA, the Linux Foundation or any government body is implied. The KR260 is named only because it is the reference hardware used in Phase I.</p>
+  </div>
+</div>
+
+<script>
+  // OCUP conversion tracking for Google Analytics 4.
+  document.addEventListener('click', function (event) {
+    const link = event.target.closest('a');
+    if (!link) return;
+
+    const container = link.closest('header, section, footer, .oh-modal');
+    const placement = container?.id || container?.className || 'unknown';
+    const href = link.getAttribute('href') || '';
+
+    if (link.matches('[data-download="whitepaper"]')) {
+      if (typeof gtag === 'function') {
+        gtag('event', 'whitepaper_download', {
+          file_name: 'OCUP_Temporal_Authority_Governance_Whitepaper_v1.5.pdf',
+          link_url: link.href,
+          button_placement: placement
+        });
+      }
+      window.dispatchEvent(new CustomEvent('ocup:whitepaper-download', {
+        detail: { href: href, placement: placement }
+      }));
+    }
+
+    if (link.matches('[data-download="better-ai-race"]')) {
+      if (typeof gtag === 'function') {
+        gtag('event', 'better_ai_race_download', {
+          file_name: 'OCUP_The_Better_AI_Race_WAICO_OSAA_Bridge_Whitepaper.pdf',
+          link_url: link.href,
+          button_placement: placement
+        });
+      }
+    }
+
+    if (href.startsWith('mailto:briefings@ocup.ai')) {
+      if (typeof gtag === 'function') {
+        let subject = '';
+        try { subject = decodeURIComponent((href.split('subject=')[1] || '')); } catch (e) {}
+        gtag('event', 'briefing_email_click', {
+          link_url: href,
+          email_subject: subject,
+          button_placement: placement
+        });
+      }
+    }
+
+    if (link.hostname === 'ocup-pilot-portal.vercel.app') {
+      if (typeof gtag === 'function') {
+        gtag('event', 'pilot_portal_click', {
+          link_url: link.href,
+          button_placement: placement
+        });
+      }
+    }
+  });
+
+  // Critical Updates signup — AJAX submit to Formspree, stays on page.
+  (function () {
+    var form = document.getElementById('updatesForm');
+    if (!form) return;
+    var status = document.getElementById('updatesStatus');
+    var submitBtn = form.querySelector('button[type="submit"]');
+
+    form.addEventListener('submit', function (event) {
+      event.preventDefault();
+
+      // Honeypot: if filled, silently drop without hitting Formspree.
+      var honeypot = form.querySelector('[name="_gotcha"]');
+      if (honeypot && honeypot.value) return;
+
+      if (submitBtn) submitBtn.disabled = true;
+      status.textContent = '';
+      status.classList.remove('updates-form__status--error', 'updates-form__status--ok');
+
+      fetch(form.action, {
+        method: 'POST',
+        body: new FormData(form),
+        headers: { 'Accept': 'application/json' }
+      })
+        .then(function (res) {
+          if (res.ok) {
+            status.textContent = "You're on the list. Thanks.";
+            status.classList.add('updates-form__status--ok');
+            form.reset();
+            if (typeof gtag === 'function') {
+              gtag('event', 'critical_updates_signup', { button_placement: 'updates' });
+            }
+          } else {
+            return res.json().then(function (data) {
+              var msg = (data && data.errors && data.errors[0] && data.errors[0].message) || 'Something went wrong. Please try again.';
+              status.textContent = msg;
+              status.classList.add('updates-form__status--error');
+            });
+          }
+        })
+        .catch(function () {
+          status.textContent = 'Something went wrong. Please try again.';
+          status.classList.add('updates-form__status--error');
+        })
+        .finally(function () {
+          if (submitBtn) submitBtn.disabled = false;
+        });
+    });
+  })();
+</script>
+<script src="validation-render.js"></script>
+<script src="main.js"></script>
+<script src="ocup-home.js"></script>
+<!-- Default Statcounter code for OCUP https://ocup.ai -->
+<script type="text/javascript">
+var sc_project=13335160;
+var sc_invisible=0;
+var sc_security="fd365dfd";
+var scJsHost = "https://";
+document.write("<sc"+"ript type='text/javascript' src='" +
+scJsHost+
+"statcounter.com/counter/counter.js'></"+"script>");
+</script>
+<noscript><div class="statcounter"><a title="Web Analytics
+Made Easy - Statcounter" href="https://statcounter.com/"
+target="_blank"><img class="statcounter"
+src="https://c.statcounter.com/13335160/0/fd365dfd/0/"
+alt="Web Analytics Made Easy - Statcounter"
+referrerPolicy="no-referrer-when-downgrade"></a></div></noscript>
+<!-- End of Statcounter Code -->
+</body>
+</html>
