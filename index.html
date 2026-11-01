@@ -83,7 +83,8 @@
 
       <div class="hero__status-banner oh-phase-banner" role="note">
         <p class="hero__status-banner__label"><span class="oh-pulse" aria-hidden="true"></span>Phase I hardware evidence complete · AMD Kria KR260</p>
-        <p class="hero__status-banner__body">On a physical KR260 reference board, a host-driven authorization sequence produced grant and then closure evidence. When the same authorization was reasserted after closure, no reopen was recorded. That is narrow, register-level evidence on one board, and we state exactly where it ends. <button type="button" class="oh-textbtn" data-modal-open="phase1Modal">See what Phase I did and did not establish →</button></p>
+        <p class="hero__status-banner__body">On a physical KR260 reference board, a host-driven authorization sequence produced grant and then closure evidence. When the same authorization was reasserted after closure, no reopen was recorded. That is narrow, register-level evidence, and we state exactly where it ends.</p>
+        <p class="hero__status-banner__body oh-phase-next"><strong>Next, Phase II:</strong> show that this authority can govern a real resource through a non-bypassable hardware path. <button type="button" class="oh-textbtn" data-modal-open="phase1Modal">See what Phase I did and did not establish →</button></p>
       </div>
     </div>
   </section>
@@ -98,6 +99,32 @@
     <p class="oh-statement__eyebrow">The governing invariant</p>
     <blockquote class="oh-statement__quote">Machines may exercise delegated authority, but must not become <em>the source of their own continued authority.</em></blockquote>
     <p class="oh-statement__sub">Let nations build extraordinary machines. Let companies compete to make them useful. Let humanity establish this one boundary together.</p>
+  </section>
+
+  <!-- ============ SIGNATURE DIAGRAM: THE AUTHORITY GATE ============ -->
+  <section class="section oh-gate" id="gate">
+    <div class="section__inner">
+      <p class="section__eyebrow">How it works</p>
+      <h2 class="section__heading">Intelligence decides. <em>Authority is decided elsewhere.</em></h2>
+      <p class="section__body">OCUP sits between an autonomous system and the resource it wants to use. The workload can ask, but it can't grant, extend, renew or restore its own authority. Those inputs arrive from outside it: independent validators, human institutions and trusted time. Every decision leaves evidence behind.</p>
+    </div>
+    <figure class="oh-gate__figure">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 600" role="img" aria-labelledby="t-w d-w" class="oh-gate__svg oh-gate__svg--wide"><title id="t-w">OCUP authority gate: intended architecture</title><desc id="d-w">An autonomous intelligence sends requests to the OCUP authority gate, which controls a consequential resource such as motor enable, accelerator access, network egress or cryptographic keys. Authorization and trusted time enter the gate from independent sources above. The workload has no path to renew its own authority. Every decision produces an evidence record. Intended architecture; the non-bypassable resource gate is the Phase II objective.</desc><defs>
+  <marker id="a-w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4fb3d9"/></marker>
+  <marker id="g-w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e8c37a"/></marker>
+  <marker id="e-w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7d879a"/></marker>
+  <linearGradient id="gate-w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#173246"/><stop offset="1" stop-color="#0f1a26"/></linearGradient>
+  <filter id="glow-w" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="10" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs><rect x="330" y="20" width="340" height="118" rx="14" fill="#191a1c" stroke="#e8c37a" stroke-width="1.5"/><text x="352" y="52" font-family="'IBM Plex Mono',ui-monospace,monospace" font-size="12" letter-spacing="2" fill="#e8c37a">INDEPENDENT AUTHORITY</text><text x="352" y="80" font-family="'Space Grotesk','Helvetica Neue',Arial,sans-serif" font-size="19" font-weight="600" fill="#e9edf3">Authorization &amp; renewal</text><text x="352" y="106" font-family="'IBM Plex Sans','Helvetica Neue',Arial,sans-serif" font-size="14.5" fill="#b4bdcc">QVN validators · human institutions</text><text x="352" y="127" font-family="'IBM Plex Sans','Helvetica Neue',Arial,sans-serif" font-size="14.5" fill="#b4bdcc">Trusted time: issue, expiry, renewal</text><line x1="500" y1="140" x2="500" y2="200" stroke="#e8c37a" stroke-width="2.5" marker-end="url(#g-w)"/><text x="512" y="172" font-family="'IBM Plex Mono',ui-monospace,monospace" font-size="12" fill="#e8c37a">grants · renews · revokes</text><rect x="24" y="214" width="260" height="150" rx="14" fill="#121722" stroke="#2b3446" stroke-width="1.5"/><text x="46" y="246" font-family="'IBM Plex Mono',ui-monospace,monospace" font-size="12" letter-spacing="2" fill="#7d879a">AUTONOMOUS INTELLIGENCE</text><text x="46" y="274" font-family="'Space Grotesk','Helvetica Neue',Arial,sans-serif" font-size="20" font-weight="600" fill="#e9edf3">AI · agent · robot</text><text x="46" y="300" font-family="'IBM Plex Sans','Helvetica Neue',Arial,sans-serif" font-size="14.5" fill="#b4bdcc">Decides what it</text><text x="46" y="321" font-family="'IBM Plex Sans','Helvetica Neue',Arial,sans-serif" font-size="14.5" fill="#b4bdcc">wants to do</text><rect x="352" y="204" width="296" height="170" rx="16" fill="url(#gate-w)" stroke="#4fb3d9" stroke-width="2.5" filter="url(#glow-w)"/><text x="500" y="240" text-anchor="middle" font-family="'IBM Plex Mono',ui-monospace,monospace" font-size="12" letter-spacing="2.4" fill="#4fb3d9">OCUP AUTHORITY GATE</text><text x="500" y="276" text-anchor="middle" font-family="'Space Grotesk','Helvetica Neue',Arial,sans-serif" font-size="24" font-weight="700" fill="#e9edf3">Is authority valid</text><text x="500" y="304" text-anchor="middle" font-family="'Space Grotesk','Helvetica Neue',Arial,sans-serif" font-size="24" font-weight="700" fill="#e9edf3">still, now?</text><text x="500" y="340" text-anchor="middle" font-family="'IBM Plex Sans','Helvetica Neue',Arial,sans-serif" font-size="14.5" fill="#b4bdcc">grant · deny · expire · step down</text><rect x="716" y="204" width="260" height="170" rx="14" fill="#121722" stroke="#4fae82" stroke-width="1.5"/><text x="738" y="236" font-family="'IBM Plex Mono',ui-monospace,monospace" font-size="12" letter-spacing="2" fill="#4fae82">CONSEQUENTIAL RESOURCE</text><text x="738" y="264" font-family="'Space Grotesk','Helvetica Neue',Arial,sans-serif" font-size="20" font-weight="600" fill="#e9edf3">Physical effect</text><text x="738" y="290" font-family="'IBM Plex Sans','Helvetica Neue',Arial,sans-serif" font-size="14.5" fill="#b4bdcc">•  Motor enable</text><text x="738" y="311" font-family="'IBM Plex Sans','Helvetica Neue',Arial,sans-serif" font-size="14.5" fill="#b4bdcc">•  Accelerator access</text><text x="738" y="332" font-family="'IBM Plex Sans','Helvetica Neue',Arial,sans-serif" font-size="14.5" fill="#b4bdcc">•  Network egress</text><text x="738" y="353" font-family="'IBM Plex Sans','Helvetica Neue',Arial,sans-serif" font-size="14.5" fill="#b4bdcc">•  Cryptographic keys</text><line x1="286" y1="289" x2="346" y2="289" stroke="#4fb3d9" stroke-width="2.5" marker-end="url(#a-w)"/><text x="316" y="278" text-anchor="middle" font-family="'IBM Plex Mono',ui-monospace,monospace" font-size="12" fill="#4fb3d9">request</text><line x1="650" y1="289" x2="710" y2="289" stroke="#4fb3d9" stroke-width="2.5" marker-end="url(#a-w)"/><text x="680" y="278" text-anchor="middle" font-family="'IBM Plex Mono',ui-monospace,monospace" font-size="12" fill="#4fb3d9">enable</text><path d="M154,212 C154,150 230,84 322,80" fill="none" stroke="#c9615f" stroke-width="2" stroke-dasharray="6 6"/><circle cx="236" cy="104" r="15" fill="#0b0e14" stroke="#c9615f" stroke-width="2"/><path d="M229,97 L243,111 M243,97 L229,111" stroke="#c9615f" stroke-width="2.5"/><text x="24" y="70" font-family="'IBM Plex Mono',ui-monospace,monospace" font-size="12" fill="#c9615f">no path to extend, renew</text><text x="24" y="88" font-family="'IBM Plex Mono',ui-monospace,monospace" font-size="12" fill="#c9615f">or restore its own authority</text><line x1="500" y1="376" x2="500" y2="430" stroke="#7d879a" stroke-width="2" marker-end="url(#e-w)"/><rect x="330" y="436" width="340" height="100" rx="14" fill="#121722" stroke="#2b3446" stroke-width="1.5"/><text x="352" y="468" font-family="'IBM Plex Mono',ui-monospace,monospace" font-size="12" letter-spacing="2" fill="#7d879a">EVIDENCE RECORD</text><text x="352" y="496" font-family="'Space Grotesk','Helvetica Neue',Arial,sans-serif" font-size="18" font-weight="600" fill="#e9edf3">Reviewable afterward</text><text x="352" y="522" font-family="'IBM Plex Sans','Helvetica Neue',Arial,sans-serif" font-size="14.5" fill="#b4bdcc">grants · denials · expiry · attempted extension</text><text x="500" y="568" text-anchor="middle" font-family="'IBM Plex Sans','Helvetica Neue',Arial,sans-serif" font-size="15" font-style="italic" fill="#e8c37a">A machine may decide what it wants to do. It cannot unilaterally decide whether it remains authorized to do it.</text><text x="500" y="590" text-anchor="middle" font-family="'IBM Plex Mono',ui-monospace,monospace" font-size="11" fill="#7d879a">INTENDED ARCHITECTURE · non-bypassable resource gating is the Phase II objective, not a Phase I result · OCUP.ai</text></svg>
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 1050" role="img" aria-labelledby="t-t" class="oh-gate__svg oh-gate__svg--tall"><title id="t-t">OCUP authority gate: intended architecture. Independent authorization and trusted time feed the gate; the workload only requests; the gate enables a consequential resource and records evidence.</title><defs>
+  <marker id="a-t" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4fb3d9"/></marker>
+  <marker id="g-t" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e8c37a"/></marker>
+  <marker id="e-t" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7d879a"/></marker>
+  <linearGradient id="gate-t" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#173246"/><stop offset="1" stop-color="#0f1a26"/></linearGradient>
+  <filter id="glow-t" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="10" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs><rect x="20" y="16" width="380" height="118" rx="14" fill="#191a1c" stroke="#e8c37a" stroke-width="1.5"/><text x="42" y="48" font-family="'IBM Plex Mono',ui-monospace,monospace" font-size="12" letter-spacing="2" fill="#e8c37a">INDEPENDENT AUTHORITY</text><text x="42" y="76" font-family="'Space Grotesk','Helvetica Neue',Arial,sans-serif" font-size="19" font-weight="600" fill="#e9edf3">Authorization &amp; renewal</text><text x="42" y="102" font-family="'IBM Plex Sans','Helvetica Neue',Arial,sans-serif" font-size="14.5" fill="#b4bdcc">QVN validators · human institutions</text><text x="42" y="123" font-family="'IBM Plex Sans','Helvetica Neue',Arial,sans-serif" font-size="14.5" fill="#b4bdcc">Trusted time: issue, expiry, renewal</text><line x1="320" y1="136" x2="320" y2="372" stroke="#e8c37a" stroke-width="2.5" marker-end="url(#g-t)"/><text x="330" y="250" font-family="'IBM Plex Mono',ui-monospace,monospace" font-size="12" fill="#e8c37a">grants</text><text x="330" y="266" font-family="'IBM Plex Mono',ui-monospace,monospace" font-size="12" fill="#e8c37a">renews</text><text x="330" y="282" font-family="'IBM Plex Mono',ui-monospace,monospace" font-size="12" fill="#e8c37a">revokes</text><rect x="20" y="176" width="260" height="110" rx="14" fill="#121722" stroke="#2b3446" stroke-width="1.5"/><text x="42" y="208" font-family="'IBM Plex Mono',ui-monospace,monospace" font-size="12" letter-spacing="2" fill="#7d879a">AUTONOMOUS INTELLIGENCE</text><text x="42" y="236" font-family="'Space Grotesk','Helvetica Neue',Arial,sans-serif" font-size="19" font-weight="600" fill="#e9edf3">AI · agent · robot</text><text x="42" y="262" font-family="'IBM Plex Sans','Helvetica Neue',Arial,sans-serif" font-size="14.5" fill="#b4bdcc">Decides what it wants to do</text><line x1="140" y1="288" x2="140" y2="372" stroke="#4fb3d9" stroke-width="2.5" marker-end="url(#a-t)"/><text x="150" y="330" font-family="'IBM Plex Mono',ui-monospace,monospace" font-size="12" fill="#4fb3d9">request</text><line x1="90" y1="174" x2="90" y2="138" stroke="#c9615f" stroke-width="2" stroke-dasharray="5 5"/><circle cx="90" cy="156" r="11" fill="#0b0e14" stroke="#c9615f" stroke-width="2"/><path d="M85,151 L95,161 M95,151 L85,161" stroke="#c9615f" stroke-width="2.2"/><text x="110" y="152" font-family="'IBM Plex Mono',ui-monospace,monospace" font-size="11" fill="#c9615f">no path to renew</text><text x="110" y="166" font-family="'IBM Plex Mono',ui-monospace,monospace" font-size="11" fill="#c9615f">its own authority</text><rect x="20" y="380" width="380" height="160" rx="16" fill="url(#gate-t)" stroke="#4fb3d9" stroke-width="2.5" filter="url(#glow-t)"/><text x="210" y="416" text-anchor="middle" font-family="'IBM Plex Mono',ui-monospace,monospace" font-size="12" letter-spacing="2.4" fill="#4fb3d9">OCUP AUTHORITY GATE</text><text x="210" y="454" text-anchor="middle" font-family="'Space Grotesk','Helvetica Neue',Arial,sans-serif" font-size="25" font-weight="700" fill="#e9edf3">Is authority valid</text><text x="210" y="484" text-anchor="middle" font-family="'Space Grotesk','Helvetica Neue',Arial,sans-serif" font-size="25" font-weight="700" fill="#e9edf3">still, now?</text><text x="210" y="518" text-anchor="middle" font-family="'IBM Plex Sans','Helvetica Neue',Arial,sans-serif" font-size="15" fill="#b4bdcc">grant · deny · expire · step down</text><line x1="210" y1="542" x2="210" y2="592" stroke="#4fb3d9" stroke-width="2.5" marker-end="url(#a-t)"/><text x="222" y="572" font-family="'IBM Plex Mono',ui-monospace,monospace" font-size="12" fill="#4fb3d9">enable</text><rect x="20" y="600" width="380" height="178" rx="14" fill="#121722" stroke="#4fae82" stroke-width="1.5"/><text x="42" y="632" font-family="'IBM Plex Mono',ui-monospace,monospace" font-size="12" letter-spacing="2" fill="#4fae82">CONSEQUENTIAL RESOURCE</text><text x="42" y="660" font-family="'Space Grotesk','Helvetica Neue',Arial,sans-serif" font-size="20" font-weight="600" fill="#e9edf3">Physical effect</text><text x="42" y="686" font-family="'IBM Plex Sans','Helvetica Neue',Arial,sans-serif" font-size="14.5" fill="#b4bdcc">•  Motor enable</text><text x="42" y="707" font-family="'IBM Plex Sans','Helvetica Neue',Arial,sans-serif" font-size="14.5" fill="#b4bdcc">•  Accelerator access</text><text x="42" y="728" font-family="'IBM Plex Sans','Helvetica Neue',Arial,sans-serif" font-size="14.5" fill="#b4bdcc">•  Network egress</text><text x="42" y="749" font-family="'IBM Plex Sans','Helvetica Neue',Arial,sans-serif" font-size="14.5" fill="#b4bdcc">•  Cryptographic keys</text><text x="210" y="800" text-anchor="middle" font-family="'IBM Plex Mono',ui-monospace,monospace" font-size="11.5" fill="#7d879a">every gate decision is recorded</text><line x1="210" y1="806" x2="210" y2="828" stroke="#7d879a" stroke-width="2" marker-end="url(#e-t)"/><rect x="20" y="834" width="380" height="100" rx="14" fill="#121722" stroke="#2b3446" stroke-width="1.5"/><text x="42" y="866" font-family="'IBM Plex Mono',ui-monospace,monospace" font-size="12" letter-spacing="2" fill="#7d879a">EVIDENCE RECORD</text><text x="42" y="894" font-family="'Space Grotesk','Helvetica Neue',Arial,sans-serif" font-size="18" font-weight="600" fill="#e9edf3">Reviewable afterward</text><text x="42" y="920" font-family="'IBM Plex Sans','Helvetica Neue',Arial,sans-serif" font-size="14.5" fill="#b4bdcc">grants · denials · expiry · attempted extension</text><text x="210" y="966" text-anchor="middle" font-family="'IBM Plex Sans','Helvetica Neue',Arial,sans-serif" font-size="15" font-style="italic" fill="#e8c37a">A machine may decide what it wants to do.</text><text x="210" y="988" text-anchor="middle" font-family="'IBM Plex Sans','Helvetica Neue',Arial,sans-serif" font-size="15" font-style="italic" fill="#e8c37a">It cannot unilaterally decide whether</text><text x="210" y="1010" text-anchor="middle" font-family="'IBM Plex Sans','Helvetica Neue',Arial,sans-serif" font-size="15" font-style="italic" fill="#e8c37a">it remains authorized to do it.</text><text x="210" y="1036" text-anchor="middle" font-family="'IBM Plex Mono',ui-monospace,monospace" font-size="10.5" fill="#7d879a">INTENDED ARCHITECTURE · PHASE II OBJECTIVE</text></svg>
+      <figcaption class="oh-gate__cap">Intended architecture, shown to explain the design. Phase I showed authority-state behavior on KR260 hardware; gating a real resource through a non-bypassable path is the Phase II objective. <a class="inline-link" href="ocup-authority-gate.svg" download>Download the diagram (SVG) ↓</a></figcaption>
+    </figure>
   </section>
 
   <!-- ============ THE MISSING LAYER ============ -->
@@ -117,16 +144,16 @@
         <span role="columnheader">Control layer</span><span role="columnheader">Answers</span><span role="columnheader">Does not prove</span>
       </div>
       <div class="oh-stack__row" role="row">
-        <span role="cell" class="oh-stack__name">Authentication</span><span role="cell">Who or what is making the request?</span><span role="cell">That the requester should <em>still</em> possess authority.</span>
+        <span role="cell" class="oh-stack__name">Authentication</span><span role="cell" data-label="Answers">Who or what is making the request?</span><span role="cell" data-label="Does not prove">That the requester should <em>still</em> possess authority.</span>
       </div>
       <div class="oh-stack__row" role="row">
-        <span role="cell" class="oh-stack__name">Access control</span><span role="cell">What is the requester generally permitted to do?</span><span role="cell">That permission remains valid under current runtime conditions.</span>
+        <span role="cell" class="oh-stack__name">Access control</span><span role="cell" data-label="Answers">What is the requester generally permitted to do?</span><span role="cell" data-label="Does not prove">That permission remains valid under current runtime conditions.</span>
       </div>
       <div class="oh-stack__row" role="row">
-        <span role="cell" class="oh-stack__name">Observability / logging</span><span role="cell">What did the system report or record?</span><span role="cell">That authority was externally bounded, or that a denial was independently enforced.</span>
+        <span role="cell" class="oh-stack__name">Observability / logging</span><span role="cell" data-label="Answers">What did the system report or record?</span><span role="cell" data-label="Does not prove">That authority was externally bounded, or that a denial was independently enforced.</span>
       </div>
       <div class="oh-stack__row oh-stack__row--ocup" role="row">
-        <span role="cell" class="oh-stack__name">Temporal Authority Governance <small>OCUP</small></span><span role="cell">Does authority exist now, within this lease, capability envelope, quorum and continuity state?</span><span role="cell">Production enforcement still requires trusted time, key custody, attestation and a non-bypassable resource gate. That is the partner agenda below.</span>
+        <span role="cell" class="oh-stack__name">Temporal Authority Governance <small>OCUP</small></span><span role="cell" data-label="Answers">Does authority exist now, within this lease, capability envelope, quorum and continuity state?</span><span role="cell" data-label="Still required">Production enforcement still requires trusted time, key custody, attestation and a non-bypassable resource gate. That is the partner agenda below.</span>
       </div>
     </div>
   </section>
@@ -141,13 +168,13 @@
       <a class="oh-door oh-door--primary" href="#engineers">
         <span class="oh-door__tag">For science &amp; engineering partners</span>
         <span class="oh-door__title">Chip makers · FPGA &amp; SoC platforms · Robotics OEMs · Autonomy stacks</span>
-        <span class="oh-door__body">Take a vendor-neutral FPGA reference path and help turn observed authority state into authority that actually gates a consequential resource, in silicon.</span>
+        <span class="oh-door__body">Start from a vendor-neutral FPGA reference path and help prove that authority can gate a real resource in hardware, non-bypassably.</span>
         <span class="oh-door__go">Engineering agenda →</span>
       </a>
       <a class="oh-door" href="#assurance">
         <span class="oh-door__tag">For risk &amp; governance partners</span>
         <span class="oh-door__title">Insurers · Reinsurers · Underwriters · Regulators · Standards bodies</span>
-        <span class="oh-door__body">Convert autonomous-system authority behavior into deterministic, reviewable evidence you can price, certify and admit against, under your own rules.</span>
+        <span class="oh-door__body">Help shape the authority evidence that could one day inform underwriting, certification and admission decisions, under your own rules.</span>
         <span class="oh-door__go">Assurance &amp; policy →</span>
       </a>
     </div>
@@ -160,6 +187,60 @@
       <h2 class="section__heading">Where authority becomes <em>physically consequential</em></h2>
       <p class="section__body">A policy the software agrees to follow isn't a boundary. The boundary is real only when the controlled resource path sits outside the governed workload's exclusive control: a motor enable, a power rail, a network egress, a signing key. Getting there takes silicon, firmware and systems engineering that no single company should own alone.</p>
       <p class="section__body">OCUP brings a working reference: a deterministic Rust control plane and completed Phase I hardware evidence on an AMD Kria KR260. The KR260 makes AMD a natural first evaluation conversation. The architecture itself is vendor-neutral, built to run on any FPGA, embedded controller, chiplet or SoC block.</p>
+    </div>
+
+    <!-- Phase I hardware evidence card (complements aicomsci.org/#fpga) -->
+    <div class="oh-hw" id="phase1-evidence">
+      <figure class="oh-hw__photo">
+        <img src="kr260-workbench-hero.jpg" width="1080" height="1439" loading="lazy" alt="The AMD Kria KR260 board used for OCUP Phase I, powered on the workbench with status LEDs lit." onerror="if(!this.dataset.f){this.dataset.f=1;this.src='https://aicomsci.org/kr260-workbench-hero.jpg';}">
+        <figcaption><span class="oh-hw__dot" aria-hidden="true"></span>Our bench · our board<br><strong>AMD Kria KR260, Phase I reference platform</strong><br><small>Lit LEDs show the board was powered. The test evidence is in the run records.</small></figcaption>
+      </figure>
+      <div class="oh-hw__body">
+        <p class="oh-hw__eyebrow">Phase I · what was demonstrated</p>
+        <h3 class="oh-hw__title">Bounded authorization behavior on <em>physical hardware</em></h3>
+        <div class="oh-hw__stats">
+          <div><b>5</b><span>documented PASS runs</span></div>
+          <div><b>KR260</b><span>AMD Kria reference board</span></div>
+          <div><b>Sep 2026</b><span>Phase I completed</span></div>
+          <div><b>0</b><span>reopens recorded under tested reassertion</span></div>
+        </div>
+        <ol class="oh-hw__seq">
+          <li><span>01</span><div><h4>Grant</h4><p>The host-driven MMIO authorization sequence produced a recorded grant indication.</p><code>STATUS[6] latched</code></div></li>
+          <li><span>02</span><div><h4>Closure</h4><p>The STATUS surface recorded closure after grant.</p><code>STATUS[5] latched</code></div></li>
+          <li><span>03</span><div><h4>No recorded reopen</h4><p>The same authorization was reasserted and confirmed by CONTROL readback; no reopen was recorded during the observation window.</p><code>STATUS[4] clear</code></div></li>
+        </ol>
+        <p class="oh-hw__runs">Passing evidence runs: 001, 002B, 003, 004, 005. Run 002A was diagnostic and is not counted.</p>
+        <p class="oh-hw__bound"><strong>Observed STATUS behavior, not resource enforcement.</strong> The sequence was host-driven over MMIO, and the STATUS bits are sticky (latched) by design. No physical resource was gated. The runs do not show independently issued authorization, trusted lease expiry, a valid second grant or complete Self-Extension Denial.</p>
+        <div class="oh-hw__links">
+          <button type="button" class="oh-textbtn" data-modal-open="phase1Modal">Full claims boundary →</button>
+          <a class="inline-link" href="https://aicomsci.org/#fpga" target="_blank" rel="noopener">Evidence journal on aicomsci.org →</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Phase II: the next experiment -->
+    <div class="oh-next" id="phase2">
+      <div class="oh-next__head">
+        <span class="oh-pill oh-pill--amber">Phase II · engineering objective, not a result</span>
+        <h3 class="oh-next__title">The next experiment: <em>govern a real resource</em></h3>
+        <p class="oh-next__lede">Demonstrate independent, non-bypassable hardware control of a consequential FPGA or SoC resource.</p>
+      </div>
+      <div class="oh-next__compare">
+        <div class="oh-next__col oh-next__col--done"><p class="oh-next__k">Phase I demonstrated</p><p>Bounded authorization behavior on physical KR260 hardware, observed on the STATUS surface.</p></div>
+        <div class="oh-next__arrow" aria-hidden="true">→</div>
+        <div class="oh-next__col oh-next__col--todo"><p class="oh-next__k">Phase II must establish</p><p>Whether that authority can govern an actual resource through a non-bypassable hardware enforcement path.</p></div>
+      </div>
+      <ol class="oh-next__goals">
+        <li><b>Real enablement.</b> Authority-controlled enablement of a real resource, such as a motor-enable line, accelerator, network egress or key.</li>
+        <li><b>Measured expiry.</b> Lease expiration that is measured and independently governed.</li>
+        <li><b>No self-renewal.</b> Unauthorized renewal or restoration is denied.</li>
+        <li><b>Hostile conditions.</b> Resistance to replay, hostile-host interference and alternate control paths.</li>
+        <li><b>Reviewable proof.</b> Evidence that someone outside the project can independently review.</li>
+      </ol>
+      <div class="oh-next__cta">
+        <a class="btn btn--primary" href="mailto:briefings@ocup.ai?subject=Phase%20II%20Engineering%20Partnership%20%E2%80%94%20Non-bypassable%20Resource%20Gate">Help engineer Phase II</a>
+        <span class="oh-next__note">We're looking for silicon, FPGA, embedded and robotics teams to design, run and independently review this experiment.</span>
+      </div>
     </div>
 
     <!-- Evidence ladder -->
@@ -185,8 +266,8 @@
         </li>
         <li class="oh-rung oh-rung--next">
           <span class="oh-pill oh-pill--amber">Phase II · partner work</span>
-          <h3>Trusted evidence, time &amp; attestation</h3>
-          <p>Secure key custody, trusted monotonic time and state continuity, rollback-resistant authority state, remote attestation, signed evidence export, hostile-host and alternate-path bypass evaluation.</p>
+          <h3>Non-bypassable resource gate · trusted time &amp; attestation</h3>
+          <p>Govern a real resource, with secure key custody, trusted monotonic time and state continuity, rollback-resistant authority state, remote attestation, signed evidence export, hostile-host and alternate-path bypass evaluation.</p>
         </li>
         <li class="oh-rung oh-rung--next">
           <span class="oh-pill oh-pill--amber">Phase III</span>
@@ -262,8 +343,8 @@
   <section class="section oh-audience oh-audience--assurance" id="assurance">
     <div class="section__inner">
       <p class="section__eyebrow">Partner path 02 · Insurance &amp; policy</p>
-      <h2 class="section__heading">Authority you can <em>underwrite, certify and admit</em></h2>
-      <p class="section__body">"We trust the model" isn't a basis for a premium, a certificate or a border crossing. As machines move goods, people and money, insurers and regulators need something more durable: evidence of what a system was authorized to do, what it was denied, what expired, and whether it tried to extend itself.</p>
+      <h2 class="section__heading">Toward authority you can <em>underwrite, certify and admit</em></h2>
+      <p class="section__body">No insurer, certifier or regulator has adopted OCUP evidence yet; that is what we want to build with you. The reason it matters: "we trust the model" isn't a basis for a premium, a certificate or a border crossing. As machines move goods, people and money, insurers and regulators need something more durable: evidence of what a system was authorized to do, what it was denied, what expired, and whether it tried to extend itself.</p>
     </div>
 
     <div class="oh-split">
@@ -271,9 +352,9 @@
         <p class="oh-panel__tag">For insurers &amp; technical underwriters</p>
         <h3>Price governed vs. ungoverned autonomy</h3>
         <ul class="oh-list">
-          <li>Deterministic evidence that supports underwriting research, exclusions, claims analysis and future pricing differentiation</li>
+          <li>Deterministic evidence that could support underwriting research, exclusions, claims analysis and, in time, pricing differentiation</li>
           <li>Defensible incident reconstruction: grant, denial, expiry, degradation and recovery records</li>
-          <li>A common evidence language for new coverage design across robotics, mobility, infrastructure and machine-initiated finance</li>
+          <li>A common evidence language that could inform new coverage design across robotics, mobility, infrastructure and machine-initiated finance</li>
         </ul>
         <a class="btn btn--secondary" href="mailto:briefings@ocup.ai?subject=Insurance%20%2F%20Underwriting%20Evidence%20Briefing">Underwriting briefing →</a>
       </div>
