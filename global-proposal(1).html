@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Global Proposal: An Aviation-Safety Model for Sovereign Autonomy | OCUP.ai</title>
+<meta name="description" content="Every nation, small or large, deserves a voice in humanity's final say. An independent proposal for a shared, sovereignty-preserving authority boundary beneath competing AI ecosystems, and the free book that carries it: HUMAN INTELLIGENCE: The Final Say.">
+<meta property="og:title" content="A Global Proposal: An Aviation-Safety Model for Sovereign Autonomy">
+<meta property="og:description" content="Compete on capability. Cooperate on one boundary. Read The Better AI Race and HUMAN INTELLIGENCE: The Final Say, free.">
+<meta property="og:image" content="https://thefinalsay.org/hat-share.jpg">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-S0TKVY1F8Y"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-S0TKVY1F8Y');
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&family=Cormorant+Garamond:ital,wght@0,600;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="ocup-home.css">
+<style>
+  /* ---- Global Proposal page only (gp-) ---- */
+  .gp-hero .hero__content { max-width: 760px; }
+  .gp-aviation {
+    margin: 0 0 1.4rem; padding: 1.4rem 1.6rem; border-radius: 14px;
+    background: rgba(11,14,20,.78); border: 1px solid rgba(62,74,96,.75); border-left: 3px solid var(--oh-human);
+    backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+    font-size: clamp(1rem, 1.5vw, 1.12rem); line-height: 1.72; color: #dfe5ee;
+  }
+  .gp-aviation p { margin: 0; }
+  .gp-aviation p + p { margin-top: .9rem; color: #fff; font-weight: 500; }
+  .gp-serif { font-family: "Cormorant Garamond", Georgia, serif; }
+  .oh-statement__quote.gp-serif { font-weight: 600; font-size: clamp(2rem, 5vw, 3.6rem); line-height: 1.12; }
+  .oh-statement__quote.gp-serif em { font-weight: 500; }
+
+  /* Prologue window */
+  .gp-house { max-width: var(--oh-max); margin: 0 auto; display: grid; grid-template-columns: 1.05fr 1fr; gap: clamp(24px,4vw,56px); align-items: center;
+    padding: clamp(26px,4vw,52px); border-radius: 22px; background: rgba(14,18,27,.9); border: 1px solid rgba(62,74,96,.75); }
+  .gp-house h2 { font-family: "Cormorant Garamond", Georgia, serif; font-weight: 600; font-size: clamp(2.2rem, 4.6vw, 3.4rem); line-height: 1.05; margin: .4rem 0 1rem; }
+  .gp-house h2 em { color: var(--oh-human); font-style: italic; font-weight: 500; }
+  .gp-house p { color: #c4ccd9; line-height: 1.7; margin: 0 0 1rem; }
+  .gp-house .gp-floor { padding: 16px 20px; border-radius: 12px; border: 1px solid rgba(232,195,122,.45); background: rgba(232,195,122,.07); color: #eef1f6; margin: 0; }
+  .gp-house blockquote { margin: 0; padding-left: clamp(18px,2.4vw,30px); border-left: 2px solid var(--oh-human);
+    font-family: "Cormorant Garamond", Georgia, serif; font-style: italic; font-size: clamp(1.3rem, 2.2vw, 1.75rem); line-height: 1.45; color: #eef1f6; }
+  .gp-house cite { display: block; margin-top: 14px; font-family: "IBM Plex Mono", monospace; font-style: normal; font-size: .74rem; letter-spacing: .16em; text-transform: uppercase; color: #98a2b3; }
+
+  /* Book giveaway */
+  .gp-book { max-width: var(--oh-max); margin: 0 auto; display: grid; grid-template-columns: 1fr 1.1fr; gap: clamp(26px,4vw,60px); align-items: center;
+    padding: clamp(26px,4vw,52px); border-radius: 22px; border: 1px solid rgba(232,195,122,.45);
+    background: linear-gradient(160deg, rgba(232,195,122,.10), rgba(14,18,27,.94) 45%); box-shadow: 0 30px 80px rgba(0,0,0,.5); }
+  .gp-covers { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+  .gp-covers figure { margin: 0; text-align: center; }
+  .gp-covers img { width: 100%; height: auto; border-radius: 4px; box-shadow: 0 26px 60px rgba(0,0,0,.65), 0 0 0 1px rgba(255,255,255,.06); }
+  .gp-covers figcaption { margin-top: 12px; font-family: "IBM Plex Mono", monospace; font-size: .72rem; letter-spacing: .2em; text-transform: uppercase; color: #98a2b3; }
+  .gp-book h2 { font-family: "Cormorant Garamond", Georgia, serif; font-weight: 600; font-size: clamp(2.2rem, 4.4vw, 3.3rem); line-height: 1.05; margin: .5rem 0 1rem; }
+  .gp-book h2 em { color: var(--oh-human); font-style: italic; font-weight: 500; }
+  .gp-book .gp-lede { color: #c4ccd9; line-height: 1.7; margin: 0 0 1.2rem; font-size: 1.05rem; }
+  .gp-dl { display: grid; gap: 10px; margin-bottom: 10px; }
+  .gp-dl .btn { justify-content: flex-start; padding: .9rem 1.2rem; }
+  .gp-dl .btn small { display: block; font-size: .68rem; letter-spacing: .14em; text-transform: uppercase; opacity: .8; }
+  .gp-dl .btn span { display: flex; flex-direction: column; text-align: left; }
+  .gp-meta { margin: 6px 0 22px; font-family: "IBM Plex Mono", monospace; font-size: .76rem; color: #98a2b3; }
+  .gp-deeper { display: flex; align-items: center; gap: 16px; padding: 18px 20px; border-radius: 14px; text-decoration: none;
+    background: rgba(11,14,20,.75); border: 1px solid var(--oh-human); transition: transform .2s, box-shadow .2s; }
+  .gp-deeper:hover { transform: translateY(-2px); box-shadow: 0 14px 40px rgba(232,195,122,.18); }
+  .gp-deeper img { width: 52px; height: 52px; flex: none; }
+  .gp-deeper b { display: block; font-family: "Cormorant Garamond", Georgia, serif; font-size: 1.45rem; color: #fff; line-height: 1.1; }
+  .gp-deeper span { font-size: .9rem; color: #c4ccd9; }
+  .gp-deeper .gp-go { margin-left: auto; font-size: 1.5rem; color: var(--oh-human); }
+
+  /* Two papers */
+  .gp-papers { max-width: var(--oh-max); margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+  .gp-paper { display: flex; flex-direction: column; gap: 10px; padding: 26px; border-radius: 18px; background: rgba(14,18,27,.9); border: 1px solid rgba(62,74,96,.75); }
+  .gp-paper .oh-panel__tag { margin: 0; }
+  .gp-paper h3 { margin: 0; font-family: "Space Grotesk", sans-serif; font-size: 1.3rem; color: #fff; line-height: 1.25; }
+  .gp-paper p { margin: 0; color: #c4ccd9; line-height: 1.6; font-size: .96rem; }
+  .gp-paper .section__actions { margin-top: auto; padding-top: 8px; }
+  .gp-paper--race { border-top: 3px solid var(--oh-human); }
+  .gp-paper--ocup { border-top: 3px solid var(--oh-accent); }
+
+  @media (max-width: 860px) {
+    .gp-house, .gp-book, .gp-papers { grid-template-columns: 1fr; }
+    .gp-covers { max-width: 440px; margin: 0 auto; }
+  }
+  @media (max-width: 520px) {
+    .gp-deeper { flex-wrap: wrap; }
+    .gp-deeper .gp-go { margin-left: 0; }
+  }
+</style>
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- ============ PAGE-LONG VIDEO BACKGROUND (same film as the homepage) ============ -->
+<div class="page-bg" aria-hidden="true">
+  <video class="page-bg__video" id="heroVideo" muted loop playsinline preload="auto" poster="hero-poster.jpg">
+    <source src="hero-bg.webm" type="video/webm">
+    <source src="hero-bg.mp4" type="video/mp4">
+  </video>
+  <div class="page-bg__poster" id="heroPoster" style="background-image:url('hero-poster.jpg')"></div>
+  <div class="page-bg__overlay"></div>
+</div>
+
+<header class="topbar">
+  <a href="index.html" style="color:inherit; text-decoration:none;">
+    <div class="topbar__mark">OCUP<span class="topbar__mark-dot">.</span>ai</div>
+  </a>
+  <nav class="topbar__nav" aria-label="Primary">
+    <a href="index.html">Home</a>
+    <a href="#house">Our House</a>
+    <a href="#proposal">The Proposal</a>
+    <a href="#book">The Book</a>
+    <a class="topbar__download" href="https://thefinalsay.org/HUMAN_INTELLIGENCE_Free_Edition.pdf" target="_blank" rel="noopener" data-download="book">Read Free ↓</a>
+    <a href="https://thefinalsay.org" target="_blank" rel="noopener">thefinalsay.org</a>
+  </nav>
+</header>
+
+<main id="main">
+
+  <!-- ============ HERO: the aviation model ============ -->
+  <section class="hero gp-hero" id="hero">
+    <div class="hero__content">
+      <p class="eyebrow">A Global Proposal · Independent discussion</p>
+      <h1 class="hero__headline">An Aviation-Safety Model for <span class="oh-glow">Sovereign Autonomy</span></h1>
+      <div class="gp-aviation">
+        <p>International aviation does not depend on a single global cockpit, licensing authority, validation network, or kill switch. Each nation retains sovereign responsibility for registering aircraft, issuing or recognizing certificates, maintaining its own trust infrastructure, controlling its airspace, and deciding what may enter. International operation becomes possible because states recognize shared minimum standards and can evaluate credentials issued under another sovereign system.</p>
+        <p>Like international civil aviation, the objective is mutual safety verification, not a global controller, centralized validation network, or universal kill switch.</p>
+      </div>
+      <div class="hero__ctas">
+        <a class="btn btn--whitepaper" href="https://thefinalsay.org/HUMAN_INTELLIGENCE_Free_Edition.pdf" target="_blank" rel="noopener" data-download="book">Read the book free ↓</a>
+        <a class="btn btn--secondary" href="OCUP_The_Better_AI_Race_WAICO_OSAA_Bridge_Whitepaper.pdf" target="_blank" rel="noopener" data-download="better-ai-race">The Better AI Race ↓</a>
+        <a class="btn btn--ghost" href="https://thefinalsay.org" target="_blank" rel="noopener">thefinalsay.org →</a>
+      </div>
+      <p class="download-note">Free PDFs · No registration required · Submitted independently by Temporal Authority Systems PBC</p>
+    </div>
+  </section>
+
+  <!-- ============ STATEMENT ============ -->
+  <section class="oh-statement" id="voice">
+    <p class="oh-statement__eyebrow">One floor beneath the race</p>
+    <blockquote class="oh-statement__quote gp-serif">Every nation, small or large, deserves a voice in <em>humanity's FINAL SAY.</em></blockquote>
+    <p class="oh-statement__sub">Let markets reveal the best autonomous systems over time, but let humanity establish the governance foundation beneath them together.</p>
+  </section>
+
+  <!-- ============ PROLOGUE: THIS IS OUR HOUSE ============ -->
+  <section class="section" id="house">
+    <div class="gp-house">
+      <div>
+        <p class="section__eyebrow">Prologue</p>
+        <h2>This is <em>our</em> house.</h2>
+        <p>Every nation is racing to build. The manifesto doesn't ask anyone to stop. It asks that, beneath the competition, we agree on one floor: machines may act with authority we grant, but they never get to grant it to themselves.</p>
+        <p class="gp-floor">For our children, and for theirs, that boundary has to be set now, while we still can. Our ancestors would expect nothing less.</p>
+      </div>
+      <blockquote>“With AI the subject du jour across every nation, it is easy to forget a truth we once held to be self-evident: this is OUR house. The time to reestablish that truth is now, as the Autonomous Era begins, because this is precisely when it is still possible.”<cite>From the Prologue · HUMAN INTELLIGENCE: The Final Say</cite></blockquote>
+    </div>
+  </section>
+
+  <!-- ============ THE PROPOSAL ============ -->
+  <section class="section" id="proposal">
+    <div class="section__inner">
+      <p class="section__eyebrow">The Better AI Race</p>
+      <h2 class="section__heading">Compete on capability. <em>Cooperate on one boundary.</em></h2>
+      <p class="section__body">Let America build. Let China build. Let every region build. Competition in models, chips and robots can stay fierce. The proposal is narrower than any treaty: independently governed systems converge on one testable rule, that a consequential machine must not become the source of its own continued authority, without converging on political control.</p>
+      <p class="section__body">As in aviation, each jurisdiction keeps its own roots of trust, validators, laws and enforcement. What crosses the border is evidence: a shared grammar that lets one sovereign system check another's bounded-authority credentials and then decide, under its own rules, what may enter.</p>
+      <ul class="oh-nots" aria-label="What cooperation does not require">
+        <li>No shared models</li><li>No shared weights</li><li>No foreign control of domestic validators</li><li>No global kill switch</li><li>No surrender of chip designs</li><li>No military systems</li>
+      </ul>
+      <p class="section__body section__body--muted">The analogy is architectural, not institutional: autonomous machines operate at a scale and speed aviation never faced. The first ask is deliberately small. It isn't to endorse OCUP or any standard, only to test whether this invariant holds across independent architectures, and what evidence anyone would need before relying on it.</p>
+      <div class="section__actions">
+        <a class="btn btn--whitepaper" href="OCUP_The_Better_AI_Race_WAICO_OSAA_Bridge_Whitepaper.pdf" target="_blank" rel="noopener" data-download="better-ai-race">Download The Better AI Race v2.1 ↓</a>
+      </div>
+      <p class="download-note">Independent discussion proposal for WAICO, OSAA and the wider standards community. No endorsement, participation or formal relationship with WAICO, OSAA, the Linux Foundation or any government is implied.</p>
+    </div>
+  </section>
+
+  <!-- ============ THE BOOK: FREE TO THE WORLD ============ -->
+  <section class="section" id="book">
+    <div class="gp-book">
+      <div class="gp-covers">
+        <figure>
+          <a href="https://thefinalsay.org" target="_blank" rel="noopener"><img src="https://thefinalsay.org/cover-en.jpg" alt="HUMAN INTELLIGENCE: The Final Say, English cover" loading="lazy"></a>
+          <figcaption>English</figcaption>
+        </figure>
+        <figure>
+          <a href="https://thefinalsay.org" target="_blank" rel="noopener"><img src="https://thefinalsay.org/cover-zh.jpg" alt="人类智能：最终决定权, Simplified Chinese cover" lang="zh" loading="lazy"></a>
+          <figcaption lang="zh">简体中文</figcaption>
+        </figure>
+      </div>
+      <div>
+        <p class="section__eyebrow">Free to the world</p>
+        <h2>Read it free, download it free. <em>Pass it on.</em></h2>
+        <p class="gp-lede">HUMAN INTELLIGENCE: The Final Say brings the whole case together in one book: the manifesto, The Better AI Race, the OCUP Temporal Authority whitepaper and the Phase I hardware evidence. It's free in black &amp; white, with no registration.</p>
+        <div class="gp-dl">
+          <a class="btn btn--whitepaper" href="https://thefinalsay.org/HUMAN_INTELLIGENCE_Free_Edition.pdf" target="_blank" rel="noopener" data-download="book"><span><small>Free · Black &amp; White · PDF</small>Download the English edition</span></a>
+          <a class="btn btn--secondary" href="https://thefinalsay.org/HUMAN_INTELLIGENCE_Free_Edition.pdf" target="_blank" rel="noopener" lang="zh" data-download="book"><span><small>中文版翻译中 · 暂提供英文版</small>下载中文版</span></a>
+        </div>
+        <p class="gp-meta">Free Edition · 154 pages · PDF</p>
+        <a class="gp-deeper" href="https://thefinalsay.org" target="_blank" rel="noopener" data-track="finalsay">
+          <img src="https://thefinalsay.org/bwrci-crest.png" alt="" loading="lazy">
+          <div><b>Go deeper at thefinalsay.org</b><span>The H.A.T. Treaty, the AI Commandments challenge, the videos, and the hardcover gift editions.</span></div>
+          <span class="gp-go" aria-hidden="true">→</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ BOTH PAPERS ============ -->
+  <section class="section" id="papers">
+    <div class="section__inner">
+      <p class="section__eyebrow">Two papers, one boundary</p>
+      <h2 class="section__heading">The global case, and <em>the engineering behind it</em></h2>
+    </div>
+    <div class="gp-papers">
+      <article class="gp-paper gp-paper--race">
+        <p class="oh-panel__tag">Macro · standards · cooperation</p>
+        <h3>The Better AI Race</h3>
+        <p>A cross-community bridge for competitive autonomy above a shared floor of human sovereignty. Version 2.1, October 2026.</p>
+        <div class="section__actions"><a class="btn btn--whitepaper" href="OCUP_The_Better_AI_Race_WAICO_OSAA_Bridge_Whitepaper.pdf" target="_blank" rel="noopener" data-download="better-ai-race">Download ↓</a></div>
+      </article>
+      <article class="gp-paper gp-paper--ocup">
+        <p class="oh-panel__tag" style="color:var(--oh-accent)">Technical · evidence · partners</p>
+        <h3>Temporal Authority Governance</h3>
+        <p>The architecture, Phase I KR260 hardware evidence and its limits, and the Phase II engineering agenda. Version 1.5, October 2026.</p>
+        <div class="section__actions">
+          <a class="btn btn--whitepaper" href="OCUP_Temporal_Authority_Governance_Whitepaper_v1.5.pdf" target="_blank" rel="noopener" data-download="whitepaper">Download ↓</a>
+          <a class="btn btn--ghost" href="index.html#engineers">Engineering on OCUP.ai →</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ CLOSING ============ -->
+  <section class="oh-statement oh-statement--close" id="invite">
+    <p class="oh-statement__eyebrow">In Hoc Una Sumus · We're in this together</p>
+    <blockquote class="oh-statement__quote gp-serif">Let nations build extraordinary machines. Let humanity keep <em>the final say.</em></blockquote>
+    <div class="oh-statement__ctas">
+      <a class="btn btn--whitepaper" href="https://thefinalsay.org/HUMAN_INTELLIGENCE_Free_Edition.pdf" target="_blank" rel="noopener" data-download="book">Read the book free ↓</a>
+      <a class="btn btn--secondary" href="https://thefinalsay.org" target="_blank" rel="noopener">Visit thefinalsay.org →</a>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer" id="contact">
+  <div class="footer__inner">
+    <div class="footer__col">
+      <div class="footer__mark">OCUP.ai</div>
+      <p class="footer__note">A global proposal by Temporal Authority Systems PBC</p>
+    </div>
+    <div class="footer__col">
+      <p class="footer__label">This page</p>
+      <p class="footer__line">The macro case for one shared boundary, and the book that carries it.</p>
+      <p class="footer__line"><a class="inline-link" href="index.html">OCUP technical evidence &amp; partner programs →</a></p>
+    </div>
+    <div class="footer__col">
+      <p class="footer__label">The work</p>
+      <p class="footer__line">Temporal Authority Systems PBC, proposing entity</p>
+      <p class="footer__line">BWRCI, governance / standards umbrella</p>
+      <p class="footer__line"><a class="inline-link" href="https://thefinalsay.org" target="_blank" rel="noopener">thefinalsay.org</a> · <a class="inline-link" href="https://aicomsci.org" target="_blank" rel="noopener">aicomsci.org</a></p>
+    </div>
+    <div class="footer__col">
+      <p class="footer__label">Read &amp; contact</p>
+      <a class="footer__cta footer__cta--stacked" href="https://thefinalsay.org/HUMAN_INTELLIGENCE_Free_Edition.pdf" target="_blank" rel="noopener" data-download="book">Read the book free ↓</a>
+      <a class="footer__cta footer__cta--stacked" href="OCUP_The_Better_AI_Race_WAICO_OSAA_Bridge_Whitepaper.pdf" target="_blank" rel="noopener" data-download="better-ai-race">The Better AI Race ↓</a>
+      <a class="footer__cta footer__cta--stacked" href="mailto:briefings@ocup.ai?subject=Global%20Proposal%20%E2%80%94%20The%20Better%20AI%20Race">briefings@ocup.ai →</a>
+    </div>
+  </div>
+  <p class="footer__fineprint">Independent proposal. No endorsement, participation or formal relationship with WAICO, OSAA, the Linux Foundation, NVIDIA, AMD or any government is implied. Not legal advice, a safety certification, a standards declaration, or a representation of any government's policy.</p>
+</footer>
+
+<script>
+  // Conversion tracking for this page.
+  document.addEventListener('click', function (event) {
+    const link = event.target.closest('a');
+    if (!link || typeof gtag !== 'function') return;
+    const container = link.closest('header, section, footer');
+    const placement = container?.id || container?.className || 'unknown';
+    const href = link.getAttribute('href') || '';
+    const kind = link.getAttribute('data-download');
+    if (kind === 'better-ai-race') gtag('event', 'better_ai_race_download', { file_name: 'OCUP_The_Better_AI_Race_WAICO_OSAA_Bridge_Whitepaper.pdf', link_url: link.href, button_placement: placement });
+    if (kind === 'whitepaper') gtag('event', 'whitepaper_download', { file_name: 'OCUP_Temporal_Authority_Governance_Whitepaper_v1.5.pdf', link_url: link.href, button_placement: placement });
+    if (kind === 'book') gtag('event', 'book_download', { file_name: 'HUMAN_INTELLIGENCE_Free_Edition.pdf', link_url: link.href, button_placement: placement });
+    if (link.hostname === 'thefinalsay.org' && !kind) gtag('event', 'finalsay_click', { link_url: link.href, button_placement: placement });
+    if (href.startsWith('mailto:briefings@ocup.ai')) gtag('event', 'briefing_email_click', { link_url: href, button_placement: placement });
+  });
+</script>
+<!-- main.js: background video start-up and section reveal (shared with the homepage) -->
+<script src="main.js"></script>
+
+<!-- Default Statcounter code for OCUP https://ocup.ai -->
+<script type="text/javascript">
+var sc_project=13335160;
+var sc_invisible=0;
+var sc_security="fd365dfd";
+var scJsHost = "https://";
+document.write("<sc"+"ript type='text/javascript' src='" +
+scJsHost+
+"statcounter.com/counter/counter.js'></"+"script>");
+</script>
+<noscript><div class="statcounter"><a title="Web Analytics
+Made Easy - Statcounter" href="https://statcounter.com/"
+target="_blank"><img class="statcounter"
+src="https://c.statcounter.com/13335160/0/fd365dfd/0/"
+alt="Web Analytics Made Easy - Statcounter"
+referrerPolicy="no-referrer-when-downgrade"></a></div></noscript>
+<!-- End of Statcounter Code -->
+</body>
+</html>
